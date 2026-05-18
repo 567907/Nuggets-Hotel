@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nugget Hotels Ltd — Abuja</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- Loading Screen -->
+<div class="loader" id="loader">
+    <div class="loader-content">
+        <div class="loader-logo">
+            <h1>Nugget</h1>
+            <p>HOTELS LTD</p>
+        </div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Navigation -->
+<nav id="navbar">
+    <div class="logo">
+        <h1>Nugget</h1>
+        <p>HOTELS LTD</p>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Slider -->
+<section id="hero">
+    <div class="hero-slides">
+        <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1600')">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <p class="slide-tag">Welcome to Nugget Hotels</p>
+                <h1>Where Luxury Meets Comfort</h1>
+                <p class="slide-sub">Experience world-class hospitality in the heart of Utako, Abuja.</p>
+                <a href="#booking" class="btn">Book Your Stay</a>
+            </div>
+        </div>
+        <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600')">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <p class="slide-tag">Elegant Rooms & Suites</p>
+                <h1>Your Perfect Home Away From Home</h1>
+                <p class="slide-sub">Beautifully appointed rooms designed for your comfort and relaxation.</p>
+                <a href="#rooms" class="btn">Explore Rooms</a>
+            </div>
+        </div>
+        <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600')">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <p class="slide-tag">Fine Dining & Events</p>
+                <h1>Unforgettable Experiences Await</h1>
+                <p class="slide-sub">From gourmet dining to grand events — we do it all with elegance.</p>
+                <a href="#facilities" class="btn">Discover More</a>
+            </div>
+        </div>
+    </div>
+    <div class="hero-controls">
+        <button class="hero-prev" onclick="changeSlide(-1)">&#8592;</button>
+        <div class="hero-dots">
+            <span class="dot active" onclick="goToSlide(0)"></span>
+            <span class="dot" onclick="goToSlide(1)"></span>
+            <span class="dot" onclick="goToSlide(2)"></span>
+        </div>
+        <button class="hero-next" onclick="changeSlide(1)">&#8594;</button>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="reveal">
+    <div class="about-container">
+        <div class="about-text">
+            <p class="section-tag">About Us</p>
+            <h2>Abuja's Premier Hospitality Destination</h2>
+            <p>Nestled in the prestigious Utako District of Abuja, Nugget Hotels Ltd has earned a reputation for delivering exceptional hospitality, comfort and elegance to every guest who walks through our doors.</p>
+            <p>Whether you are visiting Nigeria's capital for business or leisure, our dedicated team ensures every moment of your stay is memorable, warm and truly world-class.</p>
+            <div class="about-stats">
+                <div class="stat">
+                    <h3 class="counter" data-target="200">0</h3>
+                    <p>Happy Guests</p>
+                </div>
+                <div class="stat">
+                    <h3>4★</h3>
+                    <p>Star Hotel</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>Service</p>
+                </div>
+                <div class="stat">
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Amenities</p>
+                </div>
+            </div>
+        </div>
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=700" alt="Nugget Hotels Abuja">
+            <div class="about-badge">
+                <h3>Est.</h3>
+                <p>Utako<br>Abuja</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Rooms Section -->
+<section id="rooms" class="reveal">
+    <div class="section-header">
+        <p class="section-tag light">Accommodation</p>
+        <h2>Rooms & Suites</h2>
+        <p>Elegantly furnished rooms designed for the discerning traveler</p>
+    </div>
+    <div class="rooms-grid">
+        <div class="room-card">
+            <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600')"></div>
+            <div class="room-badge">From ₦35,000/night</div>
+            <div class="room-info">
+                <h3>Standard Room</h3>
+                <p>A cozy and well-appointed room perfect for solo travelers and short stays in Abuja.</p>
+                <ul>
+                    <li>✦ King Sized Bed</li>
+                    <li>✦ Air Conditioning</li>
+                    <li>✦ Free Wi-Fi</li>
+                    <li>✦ Flat Screen TV</li>
+                    <li>✦ Ensuite Bathroom</li>
+                </ul>
+                <a href="#booking" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="room-card featured">
+            <div class="room-featured-tag">Most Popular</div>
+            <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600')"></div>
+            <div class="room-badge">From ₦55,000/night</div>
+            <div class="room-info">
+                <h3>Deluxe Room</h3>
+                <p>Spacious and elegantly furnished, ideal for business travelers seeking comfort and style.</p>
+                <ul>
+                    <li>✦ King Sized Bed</li>
+                    <li>✦ Work Desk</li>
+                    <li>✦ Free Wi-Fi</li>
+                    <li>✦ Mini Bar</li>
+                    <li>✦ City View</li>
+                </ul>
+                <a href="#booking" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="room-card">
+            <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600')"></div>
+            <div class="room-badge">From ₦85,000/night</div>
+            <div class="room-info">
+                <h3>Executive Suite</h3>
+                <p>Our finest accommodation — a sanctuary of luxury and comfort in the heart of Abuja.</p>
+                <ul>
+                    <li>✦ King Sized Bed</li>
+                    <li>✦ Living Room</li>
+                    <li>✦ Free Wi-Fi</li>
+                    <li>✦ Jacuzzi</li>
+                    <li>✦ Butler Service</li>
+                </ul>
+                <a href="#booking" class="btn">Book Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Room Comparison Table -->
+<section id="comparison" class="reveal">
+    <div class="section-header">
+        <p class="section-tag">Compare</p>
+        <h2>Room Comparison</h2>
+        <p>Find the perfect room for your needs</p>
+    </div>
+    <div class="table-wrapper">
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Standard Room</th>
+                    <th class="highlight">Deluxe Room</th>
+                    <th>Executive Suite</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Price per Night</td>
+                    <td>₦35,000</td>
+                    <td class="highlight">₦55,000</td>
+                    <td>₦85,000</td>
+                </tr>
+                <tr>
+                    <td>Bed Size</td>
+                    <td>King</td>
+                    <td class="highlight">King</td>
+                    <td>King</td>
+                </tr>
+                <tr>
+                    <td>Free Wi-Fi</td>
+                    <td>✅</td>
+                    <td class="highlight">✅</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Air Conditioning</td>
+                    <td>✅</td>
+                    <td class="highlight">✅</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Flat Screen TV</td>
+                    <td>✅</td>
+                    <td class="highlight">✅</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Work Desk</td>
+                    <td>❌</td>
+                    <td class="highlight">✅</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Mini Bar</td>
+                    <td>❌</td>
+                    <td class="highlight">✅</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Living Room</td>
+                    <td>❌</td>
+                    <td class="highlight">❌</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Jacuzzi</td>
+                    <td>❌</td>
+                    <td class="highlight">❌</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Butler Service</td>
+                    <td>❌</td>
+                    <td class="highlight">❌</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>City View</td>
+                    <td>❌</td>
+                    <td class="highlight">✅</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Room Size</td>
+                    <td>25 sqm</td>
+                    <td class="highlight">35 sqm</td>
+                    <td>65 sqm</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- Facilities Section -->
+<section id="facilities" class="reveal">
+    <div class="section-header">
+        <p class="section-tag light">Amenities</p>
+        <h2>Hotel Facilities</h2>
+        <p>Everything you need for a perfect stay in Abuja</p>
+    </div>
+    <div class="facilities-grid">
+        <div class="facility-card">
+            <div class="facility-icon">🍽️</div>
+            <h3>Restaurant</h3>
+            <p>Fine dining serving Nigerian and continental cuisine daily.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🍸</div>
+            <h3>Bar & Lounge</h3>
+            <p>Elegant bar with a wide selection of premium drinks and cocktails.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🏊</div>
+            <h3>Swimming Pool</h3>
+            <p>Relaxing outdoor pool open daily for all guests.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">💪</div>
+            <h3>Fitness Center</h3>
+            <p>Fully equipped gym with modern exercise equipment.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🎤</div>
+            <h3>Conference Hall</h3>
+            <p>Professional conference facilities for meetings and events.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">📶</div>
+            <h3>Free Wi-Fi</h3>
+            <p>High speed Wi-Fi available throughout the hotel.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🅿️</div>
+            <h3>Free Parking</h3>
+            <p>Secure and spacious free parking for all guests.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🔒</div>
+            <h3>24hr Security</h3>
+            <p>Round the clock security for your safety and peace of mind.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🛎️</div>
+            <h3>Room Service</h3>
+            <p>24 hour room service available for all guests.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">👕</div>
+            <h3>Laundry</h3>
+            <p>Professional laundry and dry cleaning services.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">⚡</div>
+            <h3>Power Supply</h3>
+            <p>Uninterrupted power supply with standby generators.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🚗</div>
+            <h3>Airport Transfer</h3>
+            <p>Convenient airport pickup and drop-off on request.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="reveal">
+    <div class="section-header">
+        <p class="section-tag">Visual Tour</p>
+        <h2>Photo Gallery</h2>
+        <p>A glimpse inside Nugget Hotels Abuja</p>
+    </div>
+    <div class="gallery-grid">
+        <div class="gallery-item tall" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800" alt="Hotel Lobby">
+            <div class="gallery-overlay"><p>Hotel Lobby</p></div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600" alt="Standard Room">
+            <div class="gallery-overlay"><p>Standard Room</p></div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600" alt="Deluxe Room">
+            <div class="gallery-overlay"><p>Deluxe Room</p></div>
+        </div>
+        <div class="gallery-item wide" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800" alt="Restaurant">
+            <div class="gallery-overlay"><p>Restaurant</p></div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600" alt="Executive Suite">
+            <div class="gallery-overlay"><p>Executive Suite</p></div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600" alt="Swimming Pool">
+            <div class="gallery-overlay"><p>Swimming Pool</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close">✕</span>
+    <img src="" alt="" id="lightboxImg">
+    <p id="lightboxCaption"></p>
+</div>
+
+<!-- Testimonials Slider -->
+<section id="testimonials" class="reveal">
+    <div class="section-header">
+        <p class="section-tag light">Testimonials</p>
+        <h2>Guest Reviews</h2>
+        <p>What our guests say about their experience at Nugget Hotels</p>
+    </div>
+    <div class="testimonial-slider">
+        <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Nugget Hotels exceeded every expectation. The rooms were immaculate, the staff incredibly warm and the food was absolutely delicious. A true gem in Abuja."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">AO</div>
+                    <div>
+                        <h4>Adaeze Okonkwo</h4>
+                        <p>Business Traveler, Lagos</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"From check-in to check-out, everything was perfect. The location in Utako is ideal and the service is world class. I will definitely be returning."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">BM</div>
+                    <div>
+                        <h4>Bashir Mohammed</h4>
+                        <p>Leisure Guest, Kano</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"The Executive Suite was breathtaking. Spacious, beautifully decorated and every detail carefully thought out. Nugget Hotels is the best in Abuja without question."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">CU</div>
+                    <div>
+                        <h4>Chioma Uzoma</h4>
+                        <p>Corporate Guest, Port Harcourt</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Held our company conference here and the facilities were outstanding. The conference hall, catering and support staff made it a seamless and professional experience."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">DI</div>
+                    <div>
+                        <h4>David Ibe</h4>
+                        <p>Event Organizer, Abuja</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Clean rooms, great food and an amazing pool. The staff treated us like royalty from the moment we arrived. Nugget Hotels is now our go-to in Abuja."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">FK</div>
+                    <div>
+                        <h4>Fatima Kabir</h4>
+                        <p>Family Guest, Kaduna</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="testimonial-controls">
+            <button onclick="prevTestimonial()">&#8592;</button>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+            <button onclick="nextTestimonial()">&#8594;</button>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Section -->
+<section id="booking" class="reveal">
+    <div class="section-header">
+        <p class="section-tag">Reservations</p>
+        <h2>Book Your Stay</h2>
+        <p>Reserve your room at Nugget Hotels Abuja</p>
+    </div>
+    <div class="booking-container">
+        <div class="booking-form">
+            <div class="booking-row">
+                <div class="booking-field">
+                    <label>Check In</label>
+                    <input type="date" id="checkin">
+                </div>
+                <div class="booking-field">
+                    <label>Check Out</label>
+                    <input type="date" id="checkout">
+                </div>
+            </div>
+            <div class="booking-row">
+                <div class="booking-field">
+                    <label>Guests</label>
+                    <select id="guests">
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                    </select>
+                </div>
+                <div class="booking-field">
+                    <label>Room Type</label>
+                    <select id="roomtype">
+                        <option value="standard">Standard Room — ₦35,000/night</option>
+                        <option value="deluxe">Deluxe Room — ₦55,000/night</option>
+                        <option value="executive">Executive Suite — ₦85,000/night</option>
+                    </select>
+                </div>
+            </div>
+            <button class="btn full-btn" onclick="calculateBooking()">Check Availability</button>
+        </div>
+        <div class="booking-result" id="bookingResult">
+            <div class="booking-placeholder">
+                <p>🏨</p>
+                <h3>Your Booking Summary</h3>
+                <p>Select your dates and room type then click Check Availability.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<section id="map" class="reveal">
+    <div class="section-header">
+        <p class="section-tag">Location</p>
+        <h2>Find Us in Utako</h2>
+        <p>Plot 3, Kaura Namoda Street, Utako District, Abuja</p>
+    </div>
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3939.5!2d7.4601!3d9.0765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0bb7e8b8b8b7%3A0x1234567890abcdef!2sUtako%2C+Abuja!5e0!3m2!1sen!2sng!4v1620000000000!5m2!1sen!2sng"
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="reveal">
+    <div class="section-header">
+        <p class="section-tag light">Get In Touch</p>
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you</p>
+    </div>
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Nugget Hotels Ltd</h3>
+            <div class="contact-item">
+                <span>📍</span>
+                <div>
+                    <h4>Address</h4>
+                    <p>Plot 3, Kaura Namoda Street, Utako District, Abuja, FCT, Nigeria</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <span>📞</span>
+                <div>
+                    <h4>Phone</h4>
+                    <p>09-8746691 / 07063132465</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <span>📧</span>
+                <div>
+                    <h4>Email</h4>
+                    <p>nuggethotels@yahoo.com</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <span>🕒</span>
+                <div>
+                    <h4>Hours</h4>
+                    <p>24 Hours / 7 Days a Week</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <span>✈️</span>
+                <div>
+                    <h4>Airport Transfer</h4>
+                    <p>Available on request for all guests</p>
+                </div>
+            </div>
+        </div>
+        <div class="contact-form">
+            <h3>Send Us a Message</h3>
+            <input type="text" placeholder="Your Full Name">
+            <input type="email" placeholder="Your Email Address">
+            <input type="tel" placeholder="Your Phone Number">
+            <select>
+                <option value="">Select Enquiry Type</option>
+                <option value="booking">Room Booking</option>
+                <option value="event">Conference & Events</option>
+                <option value="dining">Restaurant Reservation</option>
+                <option value="transfer">Airport Transfer</option>
+                <option value="other">Other</option>
+            </select>
+            <textarea placeholder="Your Message"></textarea>
+            <button class="btn full-btn">Send Message</button>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-logo">
+            <h2>Nugget</h2>
+            <p class="footer-sub">HOTELS LTD</p>
+            <p class="footer-desc">A premier hospitality experience in the heart of Utako, Abuja.</p>
+        </div>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#booking">Booking</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>📍 Utako District, Abuja</p>
+            <p>📞 09-8746691</p>
+            <p>📞 07063132465</p>
+            <p>📧 nuggethotels@yahoo.com</p>
+        </div>
+        <div class="footer-hours">
+            <h3>Opening Hours</h3>
+            <p>🕒 24 Hours / 7 Days</p>
+            <p>Check-in: 2:00 PM</p>
+            <p>Check-out: 12:00 PM</p>
+            <p>✈️ Airport Transfer Available</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Nugget Hotels Ltd, Abuja. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- WhatsApp Float Button -->
+<a href="https://wa.me/2347063132465" class="whatsapp-btn" target="_blank">💬</a>
+
+<script>
+// ---- LOADER ----
+document.body.style.overflow = 'hidden';
+document.body.style.height = '100vh';
+
+window.addEventListener('load', function() {
+    setTimeout(function() {
+        document.getElementById('loader').classList.add('hide');
+        document.body.style.overflow = '';
+        document.body.style.height = '';
+    }, 1500);
+});
+
+// ---- STICKY NAV ----
+window.addEventListener('scroll', function() {
+    var navbar = document.getElementById('navbar');
+    if (window.scrollY > 80) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+});
+
+// ---- HAMBURGER ----
+function toggleMenu() {
+    document.querySelector('.nav-links').classList.toggle('open');
+}
+
+// ---- HERO SLIDER ----
+var currentSlide = 0;
+var slides = document.querySelectorAll('.hero-slide');
+var dots = document.querySelectorAll('.dot');
+
+function showSlide(n) {
+    slides[currentSlide].classList.remove('active');
+    dots[currentSlide].classList.remove('active');
+    currentSlide = (n + slides.length) % slides.length;
+    slides[currentSlide].classList.add('active');
+    dots[currentSlide].classList.add('active');
+}
+
+function changeSlide(dir) { showSlide(currentSlide + dir); }
+function goToSlide(n) { showSlide(n); }
+setInterval(function() { changeSlide(1); }, 5000);
+
+// ---- SCROLL ANIMATIONS ----
+window.addEventListener('scroll', function() {
+    document.querySelectorAll('.reveal').forEach(function(el) {
+        if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+            el.classList.add('active');
+        }
+    });
+});
+
+// ---- COUNTERS ----
+var counted = false;
+window.addEventListener('scroll', function() {
+    var about = document.getElementById('about');
+    if (!counted && about.getBoundingClientRect().top < window.innerHeight) {
+        counted = true;
+        document.querySelectorAll('.counter').forEach(function(el) {
+            var target = parseInt(el.getAttribute('data-target'));
+            var count = 0;
+            var step = target / 80;
+            var timer = setInterval(function() {
+                count += step;
+                if (count >= target) { el.innerText = target; clearInterval(timer); }
+                else { el.innerText = Math.floor(count); }
+            }, 20);
+        });
+    }
+});
+
+// ---- TESTIMONIAL SLIDER ----
+var currentTestimonial = 0;
+var testimonials = document.querySelectorAll('.testimonial-card');
+var dotsContainer = document.getElementById('testimonialDots');
+
+testimonials.forEach(function(_, i) {
+    var dot = document.createElement('span');
+    dot.classList.add('t-dot');
+    if (i === 0) dot.classList.add('active');
+    dot.onclick = function() { goToTestimonial(i); };
+    dotsContainer.appendChild(dot);
+});
+
+function showTestimonial(n) {
+    testimonials[currentTestimonial].classList.remove('active');
+    document.querySelectorAll('.t-dot')[currentTestimonial].classList.remove('active');
+    currentTestimonial = (n + testimonials.length) % testimonials.length;
+    testimonials[currentTestimonial].classList.add('active');
+    document.querySelectorAll('.t-dot')[currentTestimonial].classList.add('active');
+}
+
+function nextTestimonial() { showTestimonial(currentTestimonial + 1); }
+function prevTestimonial() { showTestimonial(currentTestimonial - 1); }
+function goToTestimonial(n) { showTestimonial(n); }
+testimonials[0].classList.add('active');
+setInterval(nextTestimonial, 6000);
+
+// ---- BOOKING CALCULATOR ----
+function calculateBooking() {
+    var checkin = document.getElementById('checkin').value;
+    var checkout = document.getElementById('checkout').value;
+    var guests = document.getElementById('guests').value;
+    var roomtype = document.getElementById('roomtype').value;
+    var result = document.getElementById('bookingResult');
+
+    if (!checkin || !checkout) {
+        result.innerHTML = '<div class="booking-placeholder"><p>⚠️</p><h3>Please select your dates</h3></div>';
+        return;
+    }
+
+    var cin = new Date(checkin);
+    var cout = new Date(checkout);
+    var nights = Math.round((cout - cin) / 86400000);
+
+    if (nights <= 0) {
+        result.innerHTML = '<div class="booking-placeholder"><p>⚠️</p><h3>Check-out must be after check-in</h3></div>';
+        return;
+    }
+
+    var prices = { standard: 35000, deluxe: 55000, executive: 85000 };
+    var names = { standard: 'Standard Room', deluxe: 'Deluxe Room', executive: 'Executive Suite' };
+    var total = prices[roomtype] * nights;
+
+    result.innerHTML = `
+        <div class="booking-summary">
+            <h3>✅ Booking Summary</h3>
+            <div class="summary-row"><span>Room</span><strong>${names[roomtype]}</strong></div>
+            <div class="summary-row"><span>Check In</span><strong>${cin.toDateString()}</strong></div>
+            <div class="summary-row"><span>Check Out</span><strong>${cout.toDateString()}</strong></div>
+            <div class="summary-row"><span>Nights</span><strong>${nights}</strong></div>
+            <div class="summary-row"><span>Guests</span><strong>${guests}</strong></div>
+            <div class="summary-row"><span>Per Night</span><strong>₦${prices[roomtype].toLocaleString()}</strong></div>
+            <div class="summary-total"><span>Total</span><strong>₦${total.toLocaleString()}</strong></div>
+            <a href="https://wa.me/2347063132465?text=Hello Nugget Hotels, I would like to book a ${names[roomtype]} for ${nights} night(s) from ${cin.toDateString()} to ${cout.toDateString()}. Total: ₦${total.toLocaleString()}" target="_blank" class="btn full-btn">Confirm on WhatsApp</a>
+        </div>
+    `;
+}
+
+// ---- LIGHTBOX ----
+function openLightbox(el) {
+    document.getElementById('lightboxImg').src = el.querySelector('img').src;
+    document.getElementById('lightboxCaption').innerText = el.querySelector('.gallery-overlay p').innerText;
+    document.getElementById('lightbox').style.display = 'flex';
+}
+function closeLightbox() { document.getElementById('lightbox').style.display = 'none'; }
+</script>
+
+</body>
+</html>
